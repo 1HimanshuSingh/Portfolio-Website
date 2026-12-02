@@ -28,8 +28,16 @@ npm run preview
 The production build is written to `dist/`.
 
 ## Deploy to Vercel
-🚀 **Live Demo:** https://portfolio-website-git-main-1himanshusinghs-projects.vercel.app/
 
+> The demo is a Vercel preview deployment and the URL may change. Replace it
+> with your stable production URL once the project is promoted to production.
+
+1. Push this project to a GitHub repository.
+2. In Vercel, choose **Add New → Project** and import the repo.
+3. Vercel auto-detects Vite — no extra config required:
+   - **Build command:** `npm run build`
+   - **Output directory:** `dist`
+4. Click **Deploy**. Every push to `main` redeploys automatically.
 
 ## Customization
 All editable content lives in `src/data.js`:
