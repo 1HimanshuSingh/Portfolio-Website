@@ -107,7 +107,7 @@ export const education = {
   degree: 'Bachelor of Engineering / Technology',
   field: 'Computer Science and Engineering',
   school: 'Chandigarh University',
-  period: 'Graduation: [Edit Year]',
+  period: 'Graduation: [2027]',
   details: [
     'Coursework in Data Structures, Algorithms, Database Management, Operating Systems and Distributed Systems.',
     'Focused on backend engineering, API design and building production-ready applications.',
