@@ -87,7 +87,7 @@ export default function Hero() {
           className="order-1 flex justify-center lg:order-2 lg:justify-end"
         >
           <ProfilePhoto
-            src="/profile.jpg"
+            src="/Himanshu%20Singh.jpg"
             alt={`${profile.name} profile photo`}
             name={profile.name}
           />
