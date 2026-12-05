@@ -6,6 +6,7 @@
   "description": "Premium Full Stack Developer portfolio for Himanshu Singh",
   "scripts": {
     "dev": "vite",
+    "prebuild": "node scripts/sync-resume.mjs",
     "build": "vite build",
     "preview": "vite preview"
   },
