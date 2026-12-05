@@ -36,9 +36,6 @@ export default function Resume() {
             Download Resume
           </a>
         </motion.div>
-        <p className="mt-4 text-xs muted">
-          Note: place your file at <code className="text-accent">public/Himanshu-Singh-Resume.pdf</code>.
-        </p>
       </div>
     </section>
   )

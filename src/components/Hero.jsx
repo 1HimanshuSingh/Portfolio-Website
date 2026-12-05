@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ArrowRight, Download, Github, Linkedin, Mail } from 'lucide-react'
+import { ArrowRight, Download, FileText, Github, Linkedin, Mail } from 'lucide-react'
 import { profile } from '../data'
 import ProfilePhoto from './ProfilePhoto'
 
@@ -7,6 +7,7 @@ const socials = [
   { icon: Github, href: profile.github, label: 'GitHub' },
   { icon: Linkedin, href: profile.linkedin, label: 'LinkedIn' },
   { icon: Mail, href: `mailto:${profile.email}`, label: 'Email' },
+  { icon: FileText, href: profile.resume, label: 'Resume' },
 ]
 
 const container = {
