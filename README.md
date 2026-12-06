@@ -11,7 +11,7 @@ A premium, fully responsive Full Stack Developer portfolio built with **React + 
 
 Link
 ## https://portfolio-website-six-nu-38.vercel.app/
-## Open the printed local URL (default: http://localhost:5173).
+
 
 The production build is written to `dist/`.
 
