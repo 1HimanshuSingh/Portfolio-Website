@@ -13,11 +13,7 @@ Link
 ## https://portfolio-website-six-nu-38.vercel.app/
 
 
-The production build is written to `dist/`.
-
-### Resume
-Replace `public/Himanshu-Singh-Resume.pdf` with your real one-page resume.
-The current file is a generated placeholder.
+The production build is written to `dist/`
 
 
 
